@@ -101,7 +101,10 @@ class Xophz_Compass_Alphabet_Soup_Admin {
 
     wp_enqueue_script(
         $this->plugin_name.'-tinymce',
-        'https://cdn.jsdelivr.net/npm/tinymce@5.0.4/tinymce.min.js'
+        includes_url( 'js/tinymce/tinymce.min.js' ),
+        array(),
+        $this->version,
+        true
     );
 	}
 
